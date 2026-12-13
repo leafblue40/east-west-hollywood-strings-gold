@@ -69,3 +69,4 @@ Enable Legato Slur on the patch and ride the mod wheel to shape dynamics, since 
 East West, Hollywood Strings, and related marks are trademarks of East West Sounds, Inc. This page is an independent quick-start reference and is not affiliated with or endorsed by the vendor.
 
 <!-- m:a1a5cae82f -->
+
